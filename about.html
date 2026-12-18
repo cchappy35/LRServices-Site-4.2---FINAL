@@ -4,8 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About & Contact — LRS Land Services</title>
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/shared.css">
+  <link rel="stylesheet" href="shared.css">
   <style>
     /* Force steel blue accent */
     :root { --orange: oklch(55% 0.15 230); --orange-dark: oklch(42% 0.14 230); }
@@ -455,17 +454,17 @@
 <!-- ── Nav ─────────────────────────────────────────────────────────────────── -->
 <nav class="site-nav">
   <div class="nav-inner">
-    <a href="/" class="nav-logo">
-      <img src="/uploads/lrs-logo-white.png" alt="LRS" class="nav-logo-img">
+    <a href="index.html" class="nav-logo">
+      <img src="images/lrs-logo-white.png" alt="LRS" class="nav-logo-img">
       <span class="nav-logo-text">
         <span class="logo-main">LRS Land Services</span>
         <span class="logo-sub">Southeast Land Clearing</span>
       </span>
     </a>
     <ul class="nav-links">
-      <li><a href="/">Home</a></li>
-      <li><a href="/services">Services</a></li>
-      <li><a href="/about" class="active">About</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html" class="active">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <a href="tel:4048891105" class="nav-phone">404-889-1105</a>
@@ -476,9 +475,9 @@
   </div>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
-  <a href="/">Home</a>
-  <a href="/services">Services</a>
-  <a href="/about">About</a>
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="about.html">About</a>
   <a href="#contact">Contact</a>
   <a href="tel:4048891105">404-889-1105</a>
   <a href="#contact" class="mobile-cta">Request a Quote →</a>
@@ -507,9 +506,9 @@
       <p>Our people stay. Our equipment is maintained. Our certifications are current. That consistency is what makes LRS the call procurement teams make again and again.</p>
     </div>
     <div class="about-img-stack">
-      <div class="about-ph-main" style="background-image:url('/uploads/img-2783.jpg'); background-size:cover; background-position:center 62%;"></div>
-      <div class="about-ph-sm" style="background-image:url('/uploads/img-1713.jpg'); background-size:cover; background-position:center 58%;"></div>
-      <div class="about-ph-sm" style="background-image:url('/uploads/img-6310.jpg'); background-size:cover; background-position:center 62%;"></div>
+      <div class="about-ph-main" style="background-image:url('images/img-2783.jpg'); background-size:cover; background-position:center 62%;"></div>
+      <div class="about-ph-sm" style="background-image:url('images/img-1713.jpg'); background-size:cover; background-position:center 58%;"></div>
+      <div class="about-ph-sm" style="background-image:url('images/img-6310.jpg'); background-size:cover; background-position:center 62%;"></div>
     </div>
   </div>
 </section>
@@ -545,6 +544,7 @@
   </div>
 </section>
 
+
 <!-- ── Service Area ──────────────────────────────────────────────────────────── -->
 <section class="area-section">
   <div class="area-inner">
@@ -567,7 +567,7 @@
       </div>
     </div>
     <div class="area-map-ph" style="padding:0;overflow:hidden;height:auto;">
-      <img loading="lazy" decoding="async" src="/uploads/pasted-1777483901089-0.png" alt="LRS Service Area Map" style="width:100%;height:auto;display:block;">
+      <img src="images/pasted-1777483901089-0.png" alt="LRS Service Area Map" style="width:100%;height:auto;display:block;">
 
     </div>
   </div>
@@ -614,8 +614,12 @@
     <div class="contact-form">
       <div class="form-title">Request a Quote</div>
       <div class="form-sub">Fill out the form and we'll follow up within one business day.</div>
-      <form id="contactForm" method="POST" action="/api/contact" onsubmit="handleSubmit(event)">
-        <p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
+      <form name="contact" method="POST" action="https://api.web3forms.com/submit" onsubmit="handleSubmit(event)">
+        <!-- Web3Forms: submissions are emailed to the address this access key was created with -->
+        <input type="hidden" name="access_key" value="6897faf7-5f68-42e1-8b5c-1317ca8e1b14">
+        <input type="hidden" name="subject" value="New quote request from lrslandservices.com">
+        <input type="hidden" name="from_name" value="LRS Land Services Website">
+        <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
         <div class="form-row">
           <div class="form-group">
             <label for="firstName">First Name</label>
@@ -709,18 +713,18 @@
     <div class="footer-col">
       <h4>Services</h4>
       <ul>
-        <li><a href="/services">Right of Way Clearing</a></li>
-        <li><a href="/services">High Voltage / Transmission</a></li>
-        <li><a href="/services">Vegetation Management</a></li>
-        <li><a href="/services">Storm Restoration</a></li>
-        <li><a href="/services">View All Services →</a></li>
+        <li><a href="services.html">Right of Way Clearing</a></li>
+        <li><a href="services.html">High Voltage / Transmission</a></li>
+        <li><a href="services.html">Vegetation Management</a></li>
+        <li><a href="services.html">Storm Restoration</a></li>
+        <li><a href="services.html">View All Services →</a></li>
       </ul>
     </div>
     <div class="footer-col">
       <h4>Company</h4>
       <ul>
-        <li><a href="/about">About LRS</a></li>
-        <li><a href="/services#safety">Safety &amp; Certs</a></li>
+        <li><a href="about.html">About LRS</a></li>
+        <li><a href="services.html#safety">Safety &amp; Certs</a></li>
         <li><a href="#gallery">Project Gallery</a></li>
         <li><a href="#contact">Contact Us</a></li>
       </ul>
@@ -747,12 +751,13 @@
     btn.disabled = true;
     btn.textContent = 'Sending…';
     try {
-      const response = await fetch('/api/contact', {
+      const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form),
       });
-      if (response.ok) {
+      const result = await response.json().catch(() => ({}));
+      if (response.ok && result.success) {
         document.querySelector('.contact-form form').style.display = 'none';
         document.getElementById('formSuccess').style.display = 'block';
       } else {

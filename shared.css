@@ -423,7 +423,7 @@ a { color: inherit; text-decoration: none; }
   content: '';
   position: absolute;
   inset: 0;
-  background-image: url('/uploads/img-6086.jpg');
+  background-image: url('images/img-6086.jpg');
   background-size: cover;
   background-position: center 55%;
   opacity: 0.35;
